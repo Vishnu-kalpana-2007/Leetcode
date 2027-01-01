@@ -6,10 +6,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/Vishnu-kalpana-2007/Leetcode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Vishnu-kalpana-2007/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Vishnu-kalpana-2007/Leetcode/tree/master/0229-majority-element-ii) |
 ## Hash Table
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Vishnu-kalpana-2007/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Vishnu-kalpana-2007/Leetcode/tree/master/0229-majority-element-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -19,14 +21,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Vishnu-kalpana-2007/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Vishnu-kalpana-2007/Leetcode/tree/master/0229-majority-element-ii) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Vishnu-kalpana-2007/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Vishnu-kalpana-2007/Leetcode/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Vishnu-kalpana-2007/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Vishnu-kalpana-2007/Leetcode/tree/master/0229-majority-element-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
